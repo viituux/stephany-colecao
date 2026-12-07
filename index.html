@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Coleção Selmar — Stephany Fashion</title>
+<title>Coleção nova — Stephany Fashion</title>
 <meta name="description" content="Coleção Selmar na Stephany Fashion: vestidos de atacado de Manaus, com preço pronto para revenda. Peça pelo WhatsApp.">
-<meta property="og:title" content="Coleção Selmar — Stephany Fashion">
+<meta property="og:title" content="Coleção nova — Stephany Fashion">
 <meta property="og:description" content="Vestidos selecionados no atacado de Manaus. Peça pelo WhatsApp.">
-<meta property="og:image" content="img/alfaiataria-louis-two.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -46,6 +46,9 @@ h1{margin:0 0 14px;font-size:clamp(32px,7vw,52px);font-weight:300;letter-spacing
 .btn-zap:hover{background:transparent;color:var(--wa)}
 
 .ver-post{display:inline-block;margin-top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.vazio{grid-column:1/-1;border:1px solid var(--line);padding:44px 26px;text-align:center;background:var(--surface)}
+.vazio h2{margin:0 0 10px;font-size:22px;font-weight:300;letter-spacing:.14em;text-transform:uppercase}
+.vazio p{margin:0 auto 22px;max-width:44ch;color:var(--muted)}
 .faixa{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;margin-bottom:44px}
 .faixa .wrap{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;justify-content:space-between}
 .faixa p{margin:0;color:var(--muted);max-width:58ch}
@@ -72,47 +75,17 @@ h1{margin:0 0 14px;font-size:clamp(32px,7vw,52px);font-weight:300;letter-spacing
 
 <main class="wrap">
   <section class="intro">
-    <p class="rotulo">Coleção Selmar</p>
-    <h1>Vestidos de atacado,<br>prontos para vender</h1>
-    <p>Peças selecionadas no atacado de Manaus, com preço de revenda já calculado. Escolha o modelo e envie o pedido pelo WhatsApp.</p>
+    <p class="rotulo">Coleção nova</p>
+    <h1>Coleção nova,<br>direto de Manaus</h1>
+    <p>Peças selecionadas para revenda, com preço pronto e pedido pelo WhatsApp. As novidades entram aqui assim que chegam.</p>
   </section>
 
   <section id="pecas" class="vitrine" aria-label="Peças da coleção">
-        <article class="card">
-      <div class="foto"><img src="img/alfaiataria-louis-two.jpg" alt="Vestido Alfaiataria Louis Two" loading="lazy"></div>
-      <h2>Vestido Alfaiataria Louis Two</h2>
-      <p class="detalhe">Alfaiataria premium, coleção de festa</p>
-      <p class="preco"><small>Preço de venda</small>R$ 127,90</p>
-      <a class="btn btn-zap" data-peca="Vestido Alfaiataria Louis Two" data-preco="127,90" data-foto="img/alfaiataria-louis-two.jpg" href="#">Pedir no WhatsApp</a>
-      <a class="ver-post" href="https://www.instagram.com/p/Dgll7q1lKgL/" target="_blank" rel="noopener">Ver no Instagram</a>
-    </article>
-
-    <article class="card">
-      <div class="foto"><img src="img/colecao-tule.jpg" alt="Vestido Tule" loading="lazy"></div>
-      <h2>Vestido Tule</h2>
-      <p class="detalhe">Tule, coleção nova</p>
-      <p class="preco"><small>Preço de venda</small>R$ 127,90</p>
-      <a class="btn btn-zap" data-peca="Vestido Tule" data-preco="127,90" data-foto="img/colecao-tule.jpg" href="#">Pedir no WhatsApp</a>
-      <a class="ver-post" href="https://www.instagram.com/p/Dginb9fyTwo/" target="_blank" rel="noopener">Ver no Instagram</a>
-    </article>
-
-    <article class="card">
-      <div class="foto"><img src="img/vestidos-poliamida.jpg" alt="Vestido Poliamida" loading="lazy"></div>
-      <h2>Vestido Poliamida</h2>
-      <p class="detalhe">Poliamida, caimento leve</p>
-      <p class="preco"><small>Preço de venda</small>R$ 87,90</p>
-      <a class="btn btn-zap" data-peca="Vestido Poliamida" data-preco="87,90" data-foto="img/vestidos-poliamida.jpg" href="#">Pedir no WhatsApp</a>
-      <a class="ver-post" href="https://www.instagram.com/p/DgbOeoLFKHS/" target="_blank" rel="noopener">Ver no Instagram</a>
-    </article>
-
-    <article class="card">
-      <div class="foto"><img src="img/alfaiataria.jpg" alt="Vestido Alfaiataria" loading="lazy"></div>
-      <h2>Vestido Alfaiataria</h2>
-      <p class="detalhe">Alfaiataria, modelagem reta</p>
-      <p class="preco"><small>Preço de venda</small>R$ 109,90</p>
-      <a class="btn btn-zap" data-peca="Vestido Alfaiataria" data-preco="109,90" data-foto="img/alfaiataria.jpg" href="#">Pedir no WhatsApp</a>
-      <a class="ver-post" href="https://www.instagram.com/p/DgZEBcEDeU3/" target="_blank" rel="noopener">Ver no Instagram</a>
-    </article>
+        <div class="vazio">
+      <h2>Peças novas chegando</h2>
+      <p>A nova coleção está sendo montada. Chama no WhatsApp que eu te aviso assim que as primeiras peças entrarem aqui.</p>
+      <a class="btn btn-zap" id="zap-vazio" href="#">Avisar quando chegar</a>
+    </div>
 
   </section>
 
@@ -135,6 +108,13 @@ h1{margin:0 0 14px;font-size:clamp(32px,7vw,52px);font-weight:300;letter-spacing
 <script>
 (function () {
   var ZAP = "5593991479653";
+  var vz = document.getElementById("zap-vazio");
+  if (vz) {
+    vz.href = "https://api.whatsapp.com/send?phone=" + ZAP + "&text=" + encodeURIComponent("Oi! Quero saber quando chega a colecao nova.");
+    vz.target = "_blank";
+    vz.rel = "noopener";
+  }
+
   var BASE = location.origin + location.pathname.replace(/[^/]*$/, "");
 
   function link(peca, preco, foto) {
