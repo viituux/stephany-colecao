@@ -80,6 +80,12 @@ async function main() {
     .then(() => true)
     .catch(() => false);
   if (!entrou) {
+    const onde = page.url();
+    const titulo = await page.title().catch(() => '?');
+    const corpo = await page.evaluate(() => (document.body ? document.body.innerText : '').replace(/\s+/g, ' ').slice(0, 220)).catch(() => '?');
+    console.error('DIAG url: ' + onde);
+    console.error('DIAG titulo: ' + titulo);
+    console.error('DIAG texto: ' + corpo);
     console.error('FALHA: nao abriu o perfil (sessao expirada ou Instagram bloqueou o acesso).');
     await browser.close();
     process.exit(1);
