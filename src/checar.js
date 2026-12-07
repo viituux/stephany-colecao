@@ -37,6 +37,22 @@ const limpar = (t) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+function legendaLimpa(info) {
+  const fontes = [info.desc, info.artigo, info.titulo];
+  for (const fonte of fontes) {
+    if (!fonte) continue;
+    let s = String(fonte);
+    const citado = s.match(/"([\s\S]+)"/);
+    if (citado && citado[1].trim()) s = citado[1];
+    s = s.replace(/^@[\w.]+ (no|on) Instagram:?\s*/i, '');
+    s = s.replace(/^\d+ likes?, \d+ comments?[^:]*:\s*/i, '');
+    s = s.replace(/^\d+ curtidas?, \d+ coment[^:]*:\s*/i, '');
+    s = s.replace(/^"|"$/g, '').trim();
+    if (s) return s;
+  }
+  return '';
+}
+
 function nomeDaPeca(legenda) {
   const primeira = String(legenda).split(/\n/)[0] || '';
   const frase = limpar(primeira).split(/[.!?;|]/)[0] || '';
@@ -46,10 +62,31 @@ function nomeDaPeca(legenda) {
 }
 
 function precoDaPeca(legenda) {
-  const m = String(legenda).match(/R\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)/);
-  if (!m) return null;
-  const n = Number(m[1].replace(/\./g, '').replace(',', '.'));
-  return Number.isFinite(n) && n > 0 ? n : null;
+  const texto = String(legenda);
+  const padroes = [
+    /(?:R\$|valor|pre[cç]o)\s*[:\-]?\s*(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)/i,
+    /(\d{1,3}(?:\.\d{3})*,\d{2})\s*(?:reais|brl)/i
+  ];
+  for (const re of padroes) {
+    const m = texto.match(re);
+    if (!m) continue;
+    const n = Number(m[1].replace(/\./g, '').replace(',', '.'));
+    if (Number.isFinite(n) && n > 0) return n;
+  }
+  return null;
+}
+
+function detalheDaPeca(legenda) {
+  const linhas = String(legenda)
+    .split(/\n+/)
+    .map((l) => l.trim())
+    .filter(Boolean)
+    .slice(1)
+    .filter((l) => !/(R\$|valor|pre[cç]o|reais)/i.test(l));
+  const txt = linhas.join(' | ').replace(/\s+/g, ' ').trim();
+  if (!txt) return '';
+  const arrumado = txt.replace(/\btm\b\.?\s*[uú]nico/i, 'Tamanho único');
+  return arrumado.length > 80 ? arrumado.slice(0, 77) + '...' : arrumado;
 }
 
 async function main() {
@@ -136,26 +173,27 @@ async function main() {
       await page.goto('https://www.instagram.com/p/' + codigo + '/', { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForTimeout(3000);
 
-      const info = await page.evaluate(() => {
-        const meta = (p) => {
-          const el = document.querySelector('meta[property="' + p + '"]');
-          return el ? el.getAttribute('content') : '';
-        };
-        let foto = meta('og:image');
-        if (!foto) {
-          const imgs = [...document.querySelectorAll('article img, main img')]
-            .map((i) => ({ src: i.getAttribute('src') || '', w: i.naturalWidth || 0 }))
-            .filter((i) => i.src.startsWith('http'))
-            .sort((a, b) => b.w - a.w);
-          foto = imgs.length ? imgs[0].src : '';
-        }
-        let texto = meta('og:title');
-        if (!texto || /Instagram/.test(texto)) {
+      let info = null;
+      for (let tent = 0; tent < 8; tent++) {
+        info = await page.evaluate(() => {
+          const meta = (p) => {
+            const el = document.querySelector('meta[property="' + p + '"]');
+            return el ? el.getAttribute('content') : '';
+          };
           const art = document.querySelector('article');
-          texto = art ? art.innerText : '';
-        }
-        return { foto, texto };
-      });
+          return {
+            foto: meta('og:image'),
+            desc: meta('og:description'),
+            titulo: meta('og:title'),
+            artigo: art ? art.innerText : ''
+          };
+        });
+        if (info && ((info.desc || '').includes('"') || (info.artigo || '').length > 20)) break;
+        await page.waitForTimeout(1500);
+      }
+      if (!info || !info.foto) {
+        info = info || {};
+      }
 
       if (!info.foto) throw new Error('sem foto no post');
 
@@ -168,11 +206,12 @@ async function main() {
       fs.mkdirSync(path.join(src, 'img', 'web'), { recursive: true });
       fs.writeFileSync(path.join(src, 'img', 'web', nomeArquivo), buf);
 
+      const legenda = legendaLimpa(info);
       const peca = {
         id,
-        nome: nomeDaPeca(info.texto),
-        detalhe: '',
-        preco: precoDaPeca(info.texto),
+        nome: nomeDaPeca(legenda),
+        detalhe: detalheDaPeca(legenda),
+        preco: precoDaPeca(legenda),
         foto: nomeArquivo,
         origem: 'https://www.instagram.com/p/' + codigo + '/'
       };
