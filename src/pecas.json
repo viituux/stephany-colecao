@@ -1,5 +1,14 @@
 {
   "rotulo": "Coleção nova",
-  "atualizado": "2026-12-06",
-  "pecas": []
+  "atualizado": "2026-12-07",
+  "pecas": [
+    {
+      "id": "stephany-DgohpwMBdH78nJzdZenu0rXII3cLbFzJJVam2k0",
+      "nome": "Peça nova",
+      "detalhe": "",
+      "preco": null,
+      "foto": "DgohpwMBdH78nJzdZenu0rXII3cLbFzJJVam2k0.jpg",
+      "origem": "https://www.instagram.com/p/DgohpwMBdH78nJzdZenu0rXII3cLbFzJJVam2k0/"
+    }
+  ]
 }
