@@ -21,9 +21,10 @@ if (!sessao) {
   process.exit(1);
 }
 
-const dados = JSON.parse(fs.readFileSync(pecasPath, 'utf8'));
+const lerJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''));
+const dados = lerJson(pecasPath);
 const vistos = fs.existsSync(vistosPath)
-  ? JSON.parse(fs.readFileSync(vistosPath, 'utf8'))
+  ? lerJson(vistosPath)
   : { vistos: [] };
 if (!Array.isArray(vistos.vistos)) vistos.vistos = [];
 
