@@ -72,13 +72,20 @@ async function main() {
   const page = await context.newPage();
   await page.goto('https://www.instagram.com/' + usuario + '/', { waitUntil: 'domcontentloaded', timeout: 60000 });
 
-  const entrou = await page
-    .waitForFunction(
-      () => /seguidores|posts|Publica/i.test(document.body.innerText) || !!document.querySelector('main'),
-      { timeout: 45000 }
-    )
-    .then(() => true)
-    .catch(() => false);
+  let entrou = false;
+  for (let i = 0; i < 45; i++) {
+    const estado = await page
+      .evaluate(() => ({
+        tamanho: (document.body ? document.body.innerText : '').length,
+        pronto: !!document.querySelector('main')
+      }))
+      .catch(() => ({ tamanho: 0, pronto: false }));
+    if (estado.pronto || estado.tamanho > 0) {
+      entrou = true;
+      break;
+    }
+    await page.waitForTimeout(1000);
+  }
   if (!entrou) {
     const onde = page.url();
     const titulo = await page.title().catch(() => '?');
@@ -126,7 +133,7 @@ async function main() {
     }
     try {
       await page.goto('https://www.instagram.com/p/' + codigo + '/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-      await page.waitForTimeout(2500);
+      await page.waitForTimeout(3000);
 
       const info = await page.evaluate(() => {
         const meta = (p) => {
