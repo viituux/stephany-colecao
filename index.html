@@ -124,6 +124,7 @@ h1{margin:0 0 14px;font-size:clamp(32px,7vw,52px);font-weight:300;letter-spacing
   }
 
   document.querySelectorAll('a.btn-zap').forEach(function (a) {
+    if (!a.dataset.peca) return;
     a.href = link(a.dataset.peca, a.dataset.preco, a.dataset.foto);
     a.target = "_blank";
     a.rel = "noopener";
