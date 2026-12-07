@@ -27,6 +27,7 @@ const vistos = fs.existsSync(vistosPath)
   ? lerJson(vistosPath)
   : { vistos: [] };
 if (!Array.isArray(vistos.vistos)) vistos.vistos = [];
+const vistosIniciais = vistos.vistos.length;
 
 const limpar = (t) =>
   String(t)
@@ -185,9 +186,12 @@ async function main() {
 
   await browser.close();
 
+  const mudouVistos = vistos.vistos.length !== vistosIniciais;
   vistos.vistos = vistos.vistos.slice(-200);
   vistos.atualizado = new Date().toISOString().slice(0, 10);
-  fs.writeFileSync(vistosPath, JSON.stringify(vistos, null, 2) + '\n', 'utf8');
+  if (mudouVistos) {
+    fs.writeFileSync(vistosPath, JSON.stringify(vistos, null, 2) + '\n', 'utf8');
+  }
 
   if (adicionadas.length) {
     dados.atualizado = new Date().toISOString().slice(0, 10);
