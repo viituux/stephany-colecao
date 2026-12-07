@@ -181,8 +181,10 @@ async function main() {
             return el ? el.getAttribute('content') : '';
           };
           const art = document.querySelector('article');
+          // og:image vem quadrada (corte 640x640); a img do artigo e a foto completa.
+          const fotoGrande = (document.querySelector('article img[srcset]') || document.querySelector('article img[src*="fbcdn"]') || {}).src || '';
           return {
-            foto: meta('og:image'),
+            foto: fotoGrande || meta('og:image'),
             desc: meta('og:description'),
             titulo: meta('og:title'),
             artigo: art ? art.innerText : ''
