@@ -20,9 +20,14 @@ const esc = (s) =>
 const brl = (n) =>
   'R$ ' + n.toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
+const precoTexto = (p) => {
+  if (p.preco == null) return 'Sob consulta';
+  return typeof p.preco === 'number' ? brl(p.preco) : String(p.preco);
+};
+
 const card = (p) => {
-  const precoTxt = p.preco == null ? 'Sob consulta' : brl(p.preco);
-  const rotuloPreco = p.preco == null ? 'Preço' : 'Preço de venda';
+  const precoTxt = precoTexto(p);
+  const rotuloPreco = p.preco == null ? 'Preço' : typeof p.preco === 'number' ? 'Preço de venda' : 'Preço';
   const origem = p.origem
     ? `\n      <a class="ver-post" href="${esc(p.origem)}" target="_blank" rel="noopener">Ver no Instagram</a>`
     : '';
@@ -43,6 +48,9 @@ const vazio = `    <div class="vazio">
 
 const itens = dados.pecas.length ? dados.pecas.map(card).join('\n\n') : vazio;
 
+const masculino = Array.isArray(dados.masculino) ? dados.masculino : [];
+const itensMasc = masculino.map(card).join('\n\n');
+
 const ogImage = dados.pecas.length
   ? `<meta property="og:image" content="img/${esc(dados.pecas[0].foto)}">`
   : '';
@@ -50,7 +58,8 @@ const ogImage = dados.pecas.length
 const html = template
   .replace(/\{\{ROTULO\}\}/g, esc(dados.rotulo))
   .replace('{{OG_IMAGE}}', ogImage)
-  .replace('<!--ITENS-->', itens);
+  .replace('<!--ITENS-->', itens)
+  .replace('<!--MASCULINO-->', itensMasc);
 
 const pastaImg = path.join(raiz, 'img');
 fs.mkdirSync(pastaImg, { recursive: true });
@@ -63,10 +72,22 @@ for (const p of dados.pecas) {
   }
 }
 
+// copia as fotos masculinas (img/masc) inteiras
+const mascOrigem = path.join(src, 'img', 'masc');
+const mascDestino = path.join(pastaImg, 'masc');
+if (fs.existsSync(mascOrigem)) {
+  fs.mkdirSync(mascDestino, { recursive: true });
+  for (const nome of fs.readdirSync(mascOrigem)) {
+    fs.copyFileSync(path.join(mascOrigem, nome), path.join(mascDestino, nome));
+  }
+}
+
 // tira do img/ as fotos de pecas que nao existem mais
 const usadas = new Set(dados.pecas.map((p) => p.foto));
 for (const nome of fs.readdirSync(pastaImg)) {
-  if (!usadas.has(nome)) fs.unlinkSync(path.join(pastaImg, nome));
+  const caminho = path.join(pastaImg, nome);
+  if (fs.statSync(caminho).isDirectory()) continue;
+  if (!usadas.has(nome)) fs.unlinkSync(caminho);
 }
 
 console.log('pecas:', dados.pecas.length, '| bytes:', Buffer.byteLength(html));
