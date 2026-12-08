@@ -9,6 +9,7 @@ const raiz = path.join(src, '..');
 
 const dados = JSON.parse(fs.readFileSync(path.join(src, 'pecas.json'), 'utf8'));
 const template = fs.readFileSync(path.join(src, 'template.html'), 'utf8');
+const templateMasc = fs.readFileSync(path.join(src, 'template-masculino.html'), 'utf8');
 
 const esc = (s) =>
   String(s)
@@ -49,21 +50,30 @@ const vazio = `    <div class="vazio">
 const itens = dados.pecas.length ? dados.pecas.map(card).join('\n\n') : vazio;
 
 const masculino = Array.isArray(dados.masculino) ? dados.masculino : [];
-const itensMasc = masculino.map(card).join('\n\n');
+const itensMasc = masculino.length ? masculino.map(card).join('\n\n') : vazio;
 
 const ogImage = dados.pecas.length
   ? `<meta property="og:image" content="img/${esc(dados.pecas[0].foto)}">`
   : '';
 
+const ogImageMasc =
+  masculino.length && !/\.webp$/i.test(masculino[0].foto)
+    ? `<meta property="og:image" content="img/${esc(masculino[0].foto)}">`
+    : '';
+
 const html = template
   .replace(/\{\{ROTULO\}\}/g, esc(dados.rotulo))
   .replace('{{OG_IMAGE}}', ogImage)
-  .replace('<!--ITENS-->', itens)
-  .replace('<!--MASCULINO-->', itensMasc);
+  .replace('<!--ITENS-->', itens);
+
+const htmlMasc = templateMasc
+  .replace('{{OG_IMAGE}}', ogImageMasc)
+  .replace('<!--ITENS-->', itensMasc);
 
 const pastaImg = path.join(raiz, 'img');
 fs.mkdirSync(pastaImg, { recursive: true });
 fs.writeFileSync(path.join(raiz, 'index.html'), html, 'utf8');
+fs.writeFileSync(path.join(raiz, 'masculino.html'), htmlMasc, 'utf8');
 
 for (const p of dados.pecas) {
   const origem = path.join(src, 'img', 'web', p.foto);
@@ -90,4 +100,8 @@ for (const nome of fs.readdirSync(pastaImg)) {
   if (!usadas.has(nome)) fs.unlinkSync(caminho);
 }
 
-console.log('pecas:', dados.pecas.length, '| bytes:', Buffer.byteLength(html));
+console.log(
+  'pecas:', dados.pecas.length,
+  '| masculino:', masculino.length,
+  '| bytes:', Buffer.byteLength(html) + Buffer.byteLength(htmlMasc)
+);
