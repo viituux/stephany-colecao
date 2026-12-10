@@ -145,6 +145,13 @@
       "detalhe": "Duas camisetas na foto. Uma branca Palm Angels, com o nome em preto no peito. Uma preta Oakley, com logo OAKLEY branco.",
       "preco": 50,
       "foto": "masc/novo-10.jpg"
+    },
+    {
+      "id": "masc-novo-11",
+      "nome": "Polo Emporio Armani azul-marinho",
+      "detalhe": "Polo azul-marinho Emporio Armani, gola branca, duas listras brancas e logo EA EMPORIO ARMANI no peito, com etiqueta.",
+      "preco": null,
+      "foto": "masc/novo-11.jpg"
     }
   ]
 }
