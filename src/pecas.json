@@ -1,6 +1,6 @@
 {
   "rotulo": "Feminino",
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-10",
   "pecas": [
     {
       "id": "stephany-Dgojj_Ch7t8CyH4Fo7XLr3nEJr4F1Gal0on0Is0",
@@ -77,580 +77,74 @@
   ],
   "masculino": [
     {
-      "id": "masc-002",
-      "nome": "BERMUDA BRIM ESPORTE FINO",
-      "preco": "R$ 74,90",
-      "foto": "masc/002.webp"
+      "id": "masc-novo-01",
+      "nome": "Bermuda cargo preta HIGH",
+      "detalhe": "Bermuda cargo preta, cós elástico com cordão, bolso cargo lateral com logo HIGH e etiqueta HIGH. Modelo casual, ideal para o dia a dia.",
+      "preco": 75,
+      "foto": "masc/novo-01.jpg"
     },
     {
-      "id": "masc-003",
-      "nome": "BERMUDA CARGO BOLSO EMBUTIDO",
-      "preco": "R$ 94,90",
-      "foto": "masc/003.webp"
+      "id": "masc-novo-02",
+      "nome": "Camiseta Lacoste listrada",
+      "detalhe": "Etiqueta M.",
+      "preco": 50,
+      "foto": "masc/novo-02.jpg"
     },
     {
-      "id": "masc-004",
-      "nome": "BERMUDA CHIMPA",
-      "preco": "R$ 49,90",
-      "foto": "masc/004.webp"
+      "id": "masc-novo-03",
+      "nome": "Bermuda Nike azul-marinho",
+      "detalhe": "Bermuda azul-marinho, cós elástico com cordão preto e swoosh Nike branco. Etiqueta SURF WEAR, tamanho M.",
+      "preco": 30,
+      "foto": "masc/novo-03.jpg"
     },
     {
-      "id": "masc-005",
-      "nome": "BERMUDA IMPORTADA TELADA",
-      "preco": "R$ 84,90",
-      "foto": "masc/005.webp"
+      "id": "masc-novo-04",
+      "nome": "Bermuda Nike preta",
+      "detalhe": "Bermuda preta de tecido leve e brilhante, bolsos laterais com zíper e swoosh Nike branco.",
+      "preco": 30,
+      "foto": "masc/novo-04.jpg"
     },
     {
-      "id": "masc-006",
-      "nome": "BERMUDA JEANS",
-      "preco": "R$ 59,90",
-      "foto": "masc/006.webp"
+      "id": "masc-novo-05",
+      "nome": "Camisetas marrons Puma e Air Jordan",
+      "detalhe": "Duas camisetas marrons na foto. Uma Puma, com logo branco no peito. Uma Air Jordan, com logo AIR JORDAN no peito.",
+      "preco": 50,
+      "foto": "masc/novo-05.jpg"
     },
     {
-      "id": "masc-007",
-      "nome": "BERMUDA JEANS PREMIUM",
-      "preco": "R$ 59,90",
-      "foto": "masc/007.webp"
+      "id": "masc-novo-06",
+      "nome": "Camisetas verdes Nike Air e Moschino",
+      "detalhe": "Duas camisetas verdes na foto. Uma Nike Air, com logo em vermelho, branco e preto. Uma Moschino, com logo MOSCH no peito.",
+      "preco": 50,
+      "foto": "masc/novo-06.jpg"
     },
     {
-      "id": "masc-008",
-      "nome": "BERMUDA TACTEL IMPORTADA",
-      "preco": "R$ 54,90",
-      "foto": "masc/008.webp"
+      "id": "masc-novo-07",
+      "nome": "Camisetas vermelhas Off-White e Nike",
+      "detalhe": "Duas camisetas vermelhas na foto. Uma Off-White, com o desenho das setas. Uma Nike, com swoosh branco.",
+      "preco": 50,
+      "foto": "masc/novo-07.jpg"
     },
     {
-      "id": "masc-009",
-      "nome": "CALÇA ADIDAS CACHARREL",
-      "preco": "R$ 39,90",
-      "foto": "masc/009.webp"
+      "id": "masc-novo-08",
+      "nome": "Camisetas pretas Mizuno",
+      "detalhe": "Duas camisetas pretas na foto. Uma Mizuno, com logo branco no peito. Outra preta, com logo dourado e branco — etiqueta M.",
+      "preco": 50,
+      "foto": "masc/novo-08.jpg"
     },
     {
-      "id": "masc-010",
-      "nome": "CALÇA BRIM ESPORTE FINO",
-      "preco": "R$ 134,90",
-      "foto": "masc/010.webp"
+      "id": "masc-novo-09",
+      "nome": "Camiseta branca relook",
+      "detalhe": "Camiseta branca, com bordado de passarinho azul no peito e listras verde-oliva nas mangas.",
+      "preco": 50,
+      "foto": "masc/novo-09.jpg"
     },
     {
-      "id": "masc-011",
-      "nome": "CALÇA BRIM TRADICIONAL",
-      "preco": "R$ 134,90",
-      "foto": "masc/011.webp"
-    },
-    {
-      "id": "masc-012",
-      "nome": "CALÇA CARGO MASCULINA",
-      "preco": "R$ 109,90",
-      "foto": "masc/012.webp"
-    },
-    {
-      "id": "masc-013",
-      "nome": "CALÇA IMPORTADA COM ZÍPER",
-      "preco": "R$ 64,90",
-      "foto": "masc/013.webp"
-    },
-    {
-      "id": "masc-014",
-      "nome": "CALÇA IMPORTADA POLIAMIDA ELASTANO",
-      "preco": "R$ 109,90",
-      "foto": "masc/014.webp"
-    },
-    {
-      "id": "masc-015",
-      "nome": "CALÇA JEANS BALÃO",
-      "preco": "R$ 124,90",
-      "foto": "masc/015.webp"
-    },
-    {
-      "id": "masc-016",
-      "nome": "CALÇA JEANS JOGADOR",
-      "preco": "R$ 129,90",
-      "foto": "masc/016.webp"
-    },
-    {
-      "id": "masc-017",
-      "nome": "CALÇA JEANS MASCULINA",
-      "preco": "R$ 89,90",
-      "foto": "masc/017.webp"
-    },
-    {
-      "id": "masc-018",
-      "nome": "CALÇA JEANS PLUS MASCULINA (48 AO 54)",
-      "preco": "R$ 119,90",
-      "foto": "masc/018.webp"
-    },
-    {
-      "id": "masc-019",
-      "nome": "CALÇA JEANS PREMIUM",
-      "preco": "R$ 119,90",
-      "foto": "masc/019.webp"
-    },
-    {
-      "id": "masc-020",
-      "nome": "CALÇA JOGGER MASCULINA",
-      "preco": "R$ 109,90",
-      "foto": "masc/020.webp"
-    },
-    {
-      "id": "masc-021",
-      "nome": "CALÇA MOLETOM MASCULINA",
-      "preco": "R$ 79,90",
-      "foto": "masc/021.webp"
-    },
-    {
-      "id": "masc-022",
-      "nome": "CALÇA MOLETOM PREMIUM MASCULINO",
-      "preco": "R$ 109,90",
-      "foto": "masc/022.webp"
-    },
-    {
-      "id": "masc-023",
-      "nome": "CALÇA PLUS SIZE PREMIUM",
-      "preco": "R$ 134,90",
-      "foto": "masc/023.webp"
-    },
-    {
-      "id": "masc-024",
-      "nome": "CAMISA ALGODÃO BÁSICA LISA",
-      "preco": "R$ 39,90",
-      "foto": "masc/024.webp"
-    },
-    {
-      "id": "masc-025",
-      "nome": "CAMISA BICOLOR",
-      "preco": "R$ 44,90",
-      "foto": "masc/025.webp"
-    },
-    {
-      "id": "masc-026",
-      "nome": "CAMISA BORDADA",
-      "preco": "R$ 44,90",
-      "foto": "masc/026.webp"
-    },
-    {
-      "id": "masc-027",
-      "nome": "CAMISA BORDADA PLUS (G1-G2-G3)",
-      "preco": "R$ 54,90",
-      "foto": "masc/027.webp"
-    },
-    {
-      "id": "masc-028",
-      "nome": "CAMISA BORDADA PUNHO",
-      "preco": "R$ 49,90",
-      "foto": "masc/028.webp"
-    },
-    {
-      "id": "masc-034",
-      "nome": "CAMISA CANELADA GOLA ALTA",
-      "preco": "R$ 54,90",
-      "foto": "masc/034.webp"
-    },
-    {
-      "id": "masc-035",
-      "nome": "CAMISA CANELADA MASCULINA",
-      "preco": "R$ 54,90",
-      "foto": "masc/035.webp"
-    },
-    {
-      "id": "masc-038",
-      "nome": "CAMISA DRY FIT PREMIUM",
-      "preco": "R$ 39,90",
-      "foto": "masc/038.webp"
-    },
-    {
-      "id": "masc-039",
-      "nome": "CAMISA ESTAMPA BORDADA",
-      "preco": "R$ 54,90",
-      "foto": "masc/039.webp"
-    },
-    {
-      "id": "masc-040",
-      "nome": "CAMISA ESTAMPA COSTA",
-      "preco": "R$ 44,90",
-      "foto": "masc/040.webp"
-    },
-    {
-      "id": "masc-041",
-      "nome": "CAMISA ESTAMPA PRENSADA",
-      "preco": "R$ 49,90",
-      "foto": "masc/041.webp"
-    },
-    {
-      "id": "masc-042",
-      "nome": "CAMISA ESTAMPADA 30.1",
-      "preco": "R$ 39,90",
-      "foto": "masc/042.webp"
-    },
-    {
-      "id": "masc-043",
-      "nome": "CAMISA FITNESS MICROFIBRA",
-      "preco": "R$ 44,90",
-      "foto": "masc/043.webp"
-    },
-    {
-      "id": "masc-045",
-      "nome": "CAMISA GOLA ALTA",
-      "preco": "R$ 54,90",
-      "foto": "masc/045.webp"
-    },
-    {
-      "id": "masc-046",
-      "nome": "CAMISA GOLA ESTAMPADA",
-      "preco": "R$ 44,90",
-      "foto": "masc/046.webp"
-    },
-    {
-      "id": "masc-047",
-      "nome": "CAMISA GOLA PADRE",
-      "preco": "R$ 49,90",
-      "foto": "masc/047.webp"
-    },
-    {
-      "id": "masc-048",
-      "nome": "CAMISA GOLA POLO",
-      "preco": "R$ 49,90",
-      "foto": "masc/048.webp"
-    },
-    {
-      "id": "masc-049",
-      "nome": "CAMISA LISTRADA MALHA LEILA",
-      "preco": "R$ 44,90",
-      "foto": "masc/049.webp"
-    },
-    {
-      "id": "masc-050",
-      "nome": "CAMISA LONG LINE",
-      "preco": "R$ 44,90",
-      "foto": "masc/050.webp"
-    },
-    {
-      "id": "masc-051",
-      "nome": "CAMISA MANGA LONGA ALGODÃO",
-      "preco": "R$ 49,90",
-      "foto": "masc/051.webp"
-    },
-    {
-      "id": "masc-052",
-      "nome": "CAMISA OVERSIZED",
-      "preco": "R$ 89,90",
-      "foto": "masc/052.webp"
-    },
-    {
-      "id": "masc-053",
-      "nome": "CAMISA PERUANA ELASTANO",
-      "preco": "R$ 69,90",
-      "foto": "masc/053.webp"
-    },
-    {
-      "id": "masc-054",
-      "nome": "CAMISA PIMA IMPORTADA",
-      "preco": "R$ 109,90",
-      "foto": "masc/054.webp"
-    },
-    {
-      "id": "masc-055",
-      "nome": "CAMISA PLUS SIZE UV (G1-G2-G3)",
-      "preco": "R$ 49,90",
-      "foto": "masc/055.webp"
-    },
-    {
-      "id": "masc-056",
-      "nome": "CAMISA POLIAMIDA IMPORTADA",
-      "preco": "R$ 84,90",
-      "foto": "masc/056.webp"
-    },
-    {
-      "id": "masc-058",
-      "nome": "CAMISA POLO BOLSO PIQUET",
-      "preco": "R$ 49,90",
-      "foto": "masc/058.webp"
-    },
-    {
-      "id": "masc-059",
-      "nome": "CAMISA POLO COMEIA MULTIMARCAS",
-      "preco": "R$ 54,90",
-      "foto": "masc/059.webp"
-    },
-    {
-      "id": "masc-060",
-      "nome": "CAMISA POLO PERUANA",
-      "preco": "R$ 89,90",
-      "foto": "masc/060.webp"
-    },
-    {
-      "id": "masc-061",
-      "nome": "CAMISA POLO PLUS (G1-G2-G3)",
-      "preco": "R$ 59,90",
-      "foto": "masc/061.webp"
-    },
-    {
-      "id": "masc-062",
-      "nome": "CAMISA POLO PLUS IMPORTADA",
-      "preco": "R$ 134,90",
-      "foto": "masc/062.webp"
-    },
-    {
-      "id": "masc-063",
-      "nome": "CAMISA POLO SUEDINE 50.1",
-      "preco": "R$ 124,90",
-      "foto": "masc/063.webp"
-    },
-    {
-      "id": "masc-064",
-      "nome": "CAMISA POLO TEXTURIZADA ZARA",
-      "preco": "R$ 89,90",
-      "foto": "masc/064.webp"
-    },
-    {
-      "id": "masc-065",
-      "nome": "CAMISA SEMI-PERUANA",
-      "preco": "R$ 54,90",
-      "foto": "masc/065.webp"
-    },
-    {
-      "id": "masc-067",
-      "nome": "CAMISA TEXTURIZADA ZARA PREMIUM",
-      "preco": "R$ 79,90",
-      "foto": "masc/067.webp"
-    },
-    {
-      "id": "masc-069",
-      "nome": "CAMISA TÉRMICA UV CAMUFLADA",
-      "preco": "R$ 54,90",
-      "foto": "masc/069.webp"
-    },
-    {
-      "id": "masc-070",
-      "nome": "CAMISA TÉRMICA UV UNISEX",
-      "preco": "R$ 44,90",
-      "foto": "masc/070.webp"
-    },
-    {
-      "id": "masc-071",
-      "nome": "CAMISA UV AGRO PRESCA",
-      "preco": "R$ 54,90",
-      "foto": "masc/071.webp"
-    },
-    {
-      "id": "masc-072",
-      "nome": "CAMISA UV MANGA CURTA",
-      "preco": "R$ 39,90",
-      "foto": "masc/072.webp"
-    },
-    {
-      "id": "masc-073",
-      "nome": "CAMISA UV POLIAMIDA",
-      "preco": "R$ 84,90",
-      "foto": "masc/073.webp"
-    },
-    {
-      "id": "masc-074",
-      "nome": "CAMISA UV POLIAMIDA",
-      "preco": "R$ 84,90",
-      "foto": "masc/074.webp"
-    },
-    {
-      "id": "masc-075",
-      "nome": "CAMISA VISCOSE",
-      "preco": "R$ 54,90",
-      "foto": "masc/075.webp"
-    },
-    {
-      "id": "masc-076",
-      "nome": "CAMISA VISCOSE",
-      "preco": "R$ 54,90",
-      "foto": "masc/076.webp"
-    },
-    {
-      "id": "masc-077",
-      "nome": "CAMISA ZARA PERUANA",
-      "preco": "R$ 79,90",
-      "foto": "masc/077.webp"
-    },
-    {
-      "id": "masc-079",
-      "nome": "CASACO CANELADO GOLA BAIXA",
-      "preco": "R$ 54,90",
-      "foto": "masc/079.webp"
-    },
-    {
-      "id": "masc-080",
-      "nome": "CASACO MOLETOM",
-      "preco": "R$ 64,90",
-      "foto": "masc/080.webp"
-    },
-    {
-      "id": "masc-081",
-      "nome": "COLETE ESPORTIVO ( PACOTE COM 6 PEÇAS )",
-      "preco": "R$ 149,90",
-      "foto": "masc/081.webp"
-    },
-    {
-      "id": "masc-083",
-      "nome": "CONJUNTO DRY FIT MASCULINO",
-      "preco": "R$ 59,90",
-      "foto": "masc/083.webp"
-    },
-    {
-      "id": "masc-084",
-      "nome": "MANGUITA UV",
-      "preco": "R$ 24,90",
-      "foto": "masc/084.webp"
-    },
-    {
-      "id": "masc-085",
-      "nome": "MAURICINHO ELASTANO",
-      "preco": "R$ 39,90",
-      "foto": "masc/085.webp"
-    },
-    {
-      "id": "masc-086",
-      "nome": "MAURICINHO PREMIUM TACTEL",
-      "preco": "R$ 34,90",
-      "foto": "masc/086.webp"
-    },
-    {
-      "id": "masc-087",
-      "nome": "MAURICINHO SARJA",
-      "preco": "R$ 74,90",
-      "foto": "masc/087.webp"
-    },
-    {
-      "id": "masc-088",
-      "nome": "POLO IMPORTADA ALGODÃO V",
-      "preco": "R$ 109,90",
-      "foto": "masc/088.webp"
-    },
-    {
-      "id": "masc-089",
-      "nome": "POLO IMPORTADA ALGODÃO ZIPER",
-      "preco": "R$ 109,90",
-      "foto": "masc/089.webp"
-    },
-    {
-      "id": "masc-090",
-      "nome": "POLO IMPORTADA POLIAMIDA",
-      "preco": "R$ 124,90",
-      "foto": "masc/090.webp"
-    },
-    {
-      "id": "masc-091",
-      "nome": "POLO ZÍPER IMPORTADA",
-      "preco": "R$ 134,90",
-      "foto": "masc/091.webp"
-    },
-    {
-      "id": "masc-092",
-      "nome": "REGATA ALGODÃO",
-      "preco": "R$ 39,90",
-      "foto": "masc/092.webp"
-    },
-    {
-      "id": "masc-093",
-      "nome": "REGATA AMERICANA",
-      "preco": "R$ 44,90",
-      "foto": "masc/093.webp"
-    },
-    {
-      "id": "masc-095",
-      "nome": "REGATA DRY FIT",
-      "preco": "R$ 39,90",
-      "foto": "masc/095.webp"
-    },
-    {
-      "id": "masc-096",
-      "nome": "SHORT CARGO",
-      "preco": "R$ 74,90",
-      "foto": "masc/096.webp"
-    },
-    {
-      "id": "masc-097",
-      "nome": "SHORT CARGO FITA",
-      "preco": "R$ 84,90",
-      "foto": "masc/097.webp"
-    },
-    {
-      "id": "masc-098",
-      "nome": "SHORT CARGO FITA",
-      "preco": "R$ 84,90",
-      "foto": "masc/098.webp"
-    },
-    {
-      "id": "masc-099",
-      "nome": "SHORT DUPLO IMPORTADO MASCULINO",
-      "preco": "R$ 109,90",
-      "foto": "masc/099.webp"
-    },
-    {
-      "id": "masc-100",
-      "nome": "SHORT DUPLO MASCULINO PREMIUM",
-      "preco": "R$ 69,90",
-      "foto": "masc/100.webp"
-    },
-    {
-      "id": "masc-101",
-      "nome": "SHORT ELASTANO CARGO",
-      "preco": "R$ 44,90",
-      "foto": "masc/101.webp"
-    },
-    {
-      "id": "masc-102",
-      "nome": "SHORT ELASTANO PREMIUM",
-      "preco": "R$ 44,90",
-      "foto": "masc/102.webp"
-    },
-    {
-      "id": "masc-103",
-      "nome": "SHORT ESPORTIVO",
-      "preco": "R$ 24,90",
-      "foto": "masc/103.webp"
-    },
-    {
-      "id": "masc-104",
-      "nome": "SHORT ESPORTIVO",
-      "preco": "R$ 24,90",
-      "foto": "masc/104.webp"
-    },
-    {
-      "id": "masc-105",
-      "nome": "SHORT IMPORTADO DOIS BOLSOS",
-      "preco": "R$ 109,90",
-      "foto": "masc/105.webp"
-    },
-    {
-      "id": "masc-106",
-      "nome": "SHORT IMPORTADO ESTAMPA INVISÍVEL",
-      "preco": "R$ 79,90",
-      "foto": "masc/106.webp"
-    },
-    {
-      "id": "masc-107",
-      "nome": "SHORT LINHO",
-      "preco": "R$ 44,90",
-      "foto": "masc/107.webp"
-    },
-    {
-      "id": "masc-108",
-      "nome": "SHORT LINHO",
-      "preco": "R$ 44,90",
-      "foto": "masc/108.webp"
-    },
-    {
-      "id": "masc-112",
-      "nome": "SHORT TACTEL MULTIMARCAS",
-      "preco": "R$ 44,90",
-      "foto": "masc/112.webp"
-    },
-    {
-      "id": "masc-113",
-      "nome": "SHORT TÉRMICO",
-      "preco": "R$ 24,90",
-      "foto": "masc/113.webp"
-    },
-    {
-      "id": "masc-114",
-      "nome": "SUÉTER",
-      "preco": "R$ 119,90",
-      "foto": "masc/114.webp"
+      "id": "masc-novo-10",
+      "nome": "Camisetas branca Palm Angels e preta Oakley",
+      "detalhe": "Duas camisetas na foto. Uma branca Palm Angels, com o nome em preto no peito. Uma preta Oakley, com logo OAKLEY branco.",
+      "preco": 50,
+      "foto": "masc/novo-10.jpg"
     }
   ]
 }
